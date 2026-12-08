@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Updated license to CERN (e7a1fae)
 - /home/akhe/development/VSCP/can4vscp-odessa/LICENSE (eaa1235)
 - Updated license and readme (3d3abd9)
